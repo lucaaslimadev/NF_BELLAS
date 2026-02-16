@@ -2,6 +2,17 @@
 
 Sistema local de emissão de NF-e para uso interno de uma única empresa brasileira. Roda em Windows, com certificado digital A3 e comunicação com a SEFAZ.
 
+**Repositório:** [https://github.com/lucaaslimadev/NF_BELLAS](https://github.com/lucaaslimadev/NF_BELLAS)
+
+## Clonar o repositório
+
+```bash
+git clone https://github.com/lucaaslimadev/NF_BELLAS.git
+cd NF_BELLAS
+```
+
+Depois siga as instruções de [Desenvolvimento](#desenvolvimento-macos) ou, no Windows, o guia [Como testar no Windows](docs/COMO_TESTAR_NO_WINDOWS.md).
+
 ## Características
 
 - **Local**: execução na máquina do usuário (localhost)

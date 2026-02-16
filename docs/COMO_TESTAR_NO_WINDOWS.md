@@ -48,11 +48,9 @@ Evite caminhos com acentos ou espaços para reduzir problemas (ex.: `C:\Projetos
 
 ```cmd
 cd C:\Projetos
-git clone <URL_DO_REPOSITORIO> NF_BELLAS
+git clone https://github.com/lucaaslimadev/NF_BELLAS.git NF_BELLAS
 cd NF_BELLAS
 ```
-
-Substitua `<URL_DO_REPOSITORIO>` pela URL do repositório (ex.: do GitHub).
 
 ---
 
